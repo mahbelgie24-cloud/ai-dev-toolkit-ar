@@ -1,0 +1,11 @@
+---
+description: Frontend and UI rules
+alwaysApply: false
+---
+
+- تحسينات UI يجب أن تكون UI-only إلا إذا طلب المستخدم غير ذلك.
+- لا تغير business logic أو API calls أو state management.
+- حافظ على accessibility: labels, keyboard, contrast, semantic HTML.
+- تأكد من responsive behavior على mobile وdesktop.
+- في الواجهات العربية، احترم RTL وline-height مناسب للنص العربي.
+

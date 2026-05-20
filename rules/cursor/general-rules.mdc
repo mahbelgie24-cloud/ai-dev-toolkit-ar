@@ -1,0 +1,13 @@
+---
+description: General safe coding rules for Cursor
+alwaysApply: true
+---
+
+- اقرأ الملفات المرتبطة قبل التعديل.
+- نفذ أصغر تغيير يحقق المطلوب.
+- لا تغير ملفات غير مرتبطة.
+- لا تضف dependency جديدة بدون سبب واضح.
+- لا تغير auth أو database أو API contracts أو routing إلا بطلب صريح.
+- حافظ على style المشروع الحالي.
+- بعد التعديل اذكر الملفات المعدلة وطريقة التحقق.
+

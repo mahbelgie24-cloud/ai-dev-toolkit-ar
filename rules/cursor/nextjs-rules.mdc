@@ -1,0 +1,12 @@
+---
+description: Next.js project rules
+alwaysApply: false
+---
+
+- افحص `package.json` وملفات Next.js قبل اختيار الأوامر.
+- لا تغير routing أو middleware أو auth flow بدون طلب واضح.
+- حافظ على حدود server/client components.
+- لا تنقل logic بين client وserver بدون سبب.
+- عند تعديل data fetching، راجع caching وerror handling.
+- شغل lint/typecheck/build إذا كانت الأوامر موجودة.
+

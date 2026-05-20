@@ -1,0 +1,12 @@
+---
+description: Safe refactor rules
+alwaysApply: false
+---
+
+- قبل refactor، اشرح الهدف والمخاطر.
+- لا تغير السلوك الخارجي.
+- قسم refactor إلى خطوات صغيرة.
+- لا تخلط refactor مع feature جديدة.
+- حافظ على أسماء public APIs ما لم يطلب تغييرها.
+- اكتب تقريرا يوضح ما بقي كما هو.
+
